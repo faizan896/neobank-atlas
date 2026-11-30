@@ -557,6 +557,13 @@ const LS={
   get(k,f){ try{const v=JSON.parse(localStorage.getItem(k)); return v==null?f:v;}catch(e){return f;} },
   set(k,v){ try{localStorage.setItem(k,JSON.stringify(v));}catch(e){} }
 };
+/* registrations carried over from the old stablecoin map: keep them, then drop the hash */
+if(location.hash.startsWith("#import=")){
+  const got=mImported(location.hash), have=LS.get("cov_merchants",[]);
+  got.forEach(p=>{ if(!have.some(m=>m.id===p.id)) have.push(p); });
+  if(got.length) LS.set("cov_merchants",have);
+  history.replaceState(null,"",location.pathname+location.search);
+}
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ageDays=d=>Math.floor((Date.now()-new Date(d).getTime())/864e5);
 
