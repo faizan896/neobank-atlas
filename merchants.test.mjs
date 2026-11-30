@@ -106,6 +106,9 @@ ok("rows without a place, name, known network or user id are dropped",
     { ...old, ll: ["1", "2"] }, null])).length === 0);
 ok("a broken or missing hash gives nothing", M.mImported("#import=%7Bnope").length === 0 &&
   M.mImported("#import=" + encodeURIComponent('{"a":1}')).length === 0 && M.mImported("").length === 0);
+ok("a pin dropped on a repeated copy of the world comes back to it",
+  M.mImported(hash([{ ...old, ll: [24.86, 67.0 + 360] }]))[0].ll[1] === 67 &&
+  M.mImported(hash([{ ...old, ll: [21.3, -157.8 - 720] }]))[0].ll[1].toFixed(1) === "-157.8");
 ok("extra fields are not carried", !("html" in M.mImported(hash([{ ...old, html: "<b>" }]))[0]));
 
 console.log("");

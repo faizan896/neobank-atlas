@@ -230,7 +230,7 @@ const MC = (()=>{
       dots = L.layerGroup().addTo(map);
       map.on("click", e=>{
         if(!$("m-reg").classList.contains("on")) return;
-        pinLL = [e.latlng.lat, e.latlng.lng];
+        pinLL = [e.latlng.lat, e.latlng.wrap().lng];
         if(pin) map.removeLayer(pin);
         pin = L.circleMarker(e.latlng, dotStyle(true, true)).addTo(map);
         $("m-pinhint").innerHTML = "Pin set — <b>"+pinLL[0].toFixed(4)+", "+pinLL[1].toFixed(4)+"</b>. Click the map again to move it.";
@@ -451,10 +451,11 @@ function mImported(hash){
   let list; try{ list = JSON.parse(decodeURIComponent(m[1])); }catch(e){ return []; }
   if(!Array.isArray(list)) return [];
   const s = (v, n) => typeof v==="string" ? v.slice(0, n) : "";
+  const lng = x => ((x + 180) % 360 + 360) % 360 - 180;
   return list.slice(0, 200).filter(p => p && typeof p.id==="string" && /^u\d+$/.test(p.id) &&
       typeof p.n==="string" && p.n.trim() && Array.isArray(p.ll) && p.ll.length===2 && p.ll.every(Number.isFinite) &&
-      Math.abs(p.ll[0])<=90 && Math.abs(p.ll[1])<=180 && Array.isArray(p.coins) && p.coins.some(c => M_COINS.includes(c)))
-    .map(p => ({ id:p.id, n:s(p.n, 120), cat:s(p.cat, 40) || "Other", src:"user", a:s(p.a, 200), ll:[p.ll[0], p.ll[1]],
+      Math.abs(p.ll[0])<=90 && Array.isArray(p.coins) && p.coins.some(c => M_COINS.includes(c)))
+    .map(p => ({ id:p.id, n:s(p.n, 120), cat:s(p.cat, 40) || "Other", src:"user", a:s(p.a, 200), ll:[p.ll[0], lng(p.ll[1])],
       coins:M_COINS.filter(c => p.coins.includes(c)), contact:s(p.contact, 200), submitted:s(p.submitted, 40) }));
 }
 
