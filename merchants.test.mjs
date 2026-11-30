@@ -93,6 +93,24 @@ ok("unnamed outlines are ignored", !idx.by.has(""));
 ok("every no-outline territory opens on a real spot", Object.values(M.M_SPOTS).every(([lat, lng, z]) =>
   Math.abs(lat) <= 90 && Math.abs(lng) <= 180 && z >= 5 && z <= 14) && "Réunion" in M.M_SPOTS);
 
+console.log("Listings carried over from the old map");
+const old = { id: "u1764000000000", n: "Chai Spot", cat: "Coffee", src: "user", a: "Saddar, Karachi", ll: [24.86, 67.0],
+  coins: ["USDT", "LN"], contact: "x@y.z", submitted: "2026-11-01T00:00:00.000Z" };
+const hash = l => "#import=" + encodeURIComponent(JSON.stringify(l));
+const got = M.mImported(hash([old]));
+ok("a saved listing comes across whole", got.length === 1 && got[0].n === old.n && same(got[0].ll, old.ll) &&
+  got[0].contact === old.contact && got[0].submitted === old.submitted && got[0].a === old.a, JSON.stringify(got));
+ok("its networks keep the map's order", same(got[0].coins, ["LN", "USDT"]), JSON.stringify(got[0].coins));
+ok("rows without a place, name, known network or user id are dropped",
+  M.mImported(hash([{ ...old, ll: [95, 0] }, { ...old, n: " " }, { ...old, coins: ["XRP"] }, { ...old, id: "b9" },
+    { ...old, ll: ["1", "2"] }, null])).length === 0);
+ok("a broken or missing hash gives nothing", M.mImported("#import=%7Bnope").length === 0 &&
+  M.mImported("#import=" + encodeURIComponent('{"a":1}')).length === 0 && M.mImported("").length === 0);
+ok("a pin dropped on a repeated copy of the world comes back to it",
+  M.mImported(hash([{ ...old, ll: [24.86, 67.0 + 360] }]))[0].ll[1] === 67 &&
+  M.mImported(hash([{ ...old, ll: [21.3, -157.8 - 720] }]))[0].ll[1].toFixed(1) === "-157.8");
+ok("extra fields are not carried", !("html" in M.mImported(hash([{ ...old, html: "<b>" }]))[0]));
+
 console.log("");
 if (fail) { console.log(fail + " check(s) failed"); process.exit(1); }
 console.log("all merchant checks passed");
