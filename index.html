@@ -561,8 +561,10 @@ const LS={
 if(location.hash.startsWith("#import=")){
   const got=mImported(location.hash), have=LS.get("cov_merchants",[]);
   got.forEach(p=>{ if(!have.some(m=>m.id===p.id)) have.push(p); });
-  if(got.length) LS.set("cov_merchants",have);
-  history.replaceState(null,"",location.pathname+location.search);
+  const kept=()=>{LS.set("cov_merchants",have); const s=LS.get("cov_merchants",[]); return got.every(p=>s.some(m=>m.id===p.id));};
+  let saved=!got.length||kept();
+  if(!saved){ try{localStorage.removeItem("cov_btcmap");}catch(e){} saved=kept(); }
+  if(saved) history.replaceState(null,"",location.pathname+location.search); /* else a reload can try again */
 }
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ageDays=d=>Math.floor((Date.now()-new Date(d).getTime())/864e5);
