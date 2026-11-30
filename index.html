@@ -557,9 +557,13 @@ const LS={
   get(k,f){ try{const v=JSON.parse(localStorage.getItem(k)); return v==null?f:v;}catch(e){return f;} },
   set(k,v){ try{localStorage.setItem(k,JSON.stringify(v));}catch(e){} }
 };
-/* registrations carried over from the old stablecoin map (only when it sent us here): keep them, then drop the hash */
-if(location.hash.startsWith("#import=")&&/^https:\/\/stablecoin-map-pink\.vercel\.app\//.test(document.referrer)){
-  const got=mImported(location.hash), have=LS.get("cov_merchants",[]);
+/* registrations carried over from the old stablecoin map: taken as is when it sent us here,
+   asked about when the browser hid where the visit came from, ignored from anywhere else */
+if(location.hash.startsWith("#import=")){
+  const fromOld=/^https:\/\/stablecoin-map-pink\.vercel\.app\//.test(document.referrer);
+  let got=(fromOld||!document.referrer)?mImported(location.hash):[];
+  if(got.length&&!fromOld&&!confirm("Add "+got.length+" business listing"+(got.length>1?"s":"")+" you registered on the old stablecoin map ("+got.map(p=>p.n).slice(0,3).join(", ")+(got.length>3?"…":"")+") to this browser?")) got=[];
+  const have=LS.get("cov_merchants",[]);
   got.forEach(p=>{ if(!have.some(m=>m.id===p.id)) have.push(p); });
   const kept=()=>{LS.set("cov_merchants",have); const s=LS.get("cov_merchants",[]); return got.every(p=>s.some(m=>m.id===p.id));};
   let saved=!got.length||kept();
