@@ -1,8 +1,13 @@
 {
-  "generated": "2026-11-30T18:42:41.246Z",
-  "runs": 21,
+  "generated": "2026-12-07T18:47:15.150Z",
+  "runs": 22,
   "checked": 50,
   "unreachable": [
+    {
+      "product": "Bleap",
+      "url": "https://www.bleap.finance/en-us/legal-agreements/bleap-cardholder-terms-eea",
+      "why": "HTTP 500"
+    },
     {
       "product": "Coinbase Card",
       "url": "https://www.coinbase.com/card",
@@ -45,6 +50,19 @@
     }
   ],
   "events": [
+    {
+      "d": "2026-12-07",
+      "p": "Tria",
+      "t": "Country list changed — 2 appeared",
+      "s": "Automated check",
+      "u": "https://www.cryptocardhub.com/card/tria-card",
+      "added": [
+        "Myanmar",
+        "Puerto Rico"
+      ],
+      "removed": [],
+      "suspect": false
+    },
     {
       "d": "2026-11-30",
       "p": "Oobit",
