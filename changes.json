@@ -1,13 +1,8 @@
 {
-  "generated": "2026-12-07T18:47:15.150Z",
-  "runs": 22,
+  "generated": "2026-12-15T00:57:36.640Z",
+  "runs": 23,
   "checked": 50,
   "unreachable": [
-    {
-      "product": "Bleap",
-      "url": "https://www.bleap.finance/en-us/legal-agreements/bleap-cardholder-terms-eea",
-      "why": "HTTP 500"
-    },
     {
       "product": "Coinbase Card",
       "url": "https://www.coinbase.com/card",
@@ -50,6 +45,123 @@
     }
   ],
   "events": [
+    {
+      "d": "2026-12-15",
+      "p": "Binance Card",
+      "t": "Country list changed — 4 appeared",
+      "s": "Automated check",
+      "u": "https://www.cryptocardhub.com/card/binance-card",
+      "added": [
+        "Argentina",
+        "Australia",
+        "New Zealand",
+        "Uruguay"
+      ],
+      "removed": [],
+      "suspect": false
+    },
+    {
+      "d": "2026-12-15",
+      "p": "Cypher",
+      "t": "Country list changed — 2 appeared",
+      "s": "Automated check",
+      "u": "https://www.cryptocardhub.com/card/cypher-card",
+      "added": [
+        "Australia",
+        "Canada"
+      ],
+      "removed": [],
+      "suspect": false
+    },
+    {
+      "d": "2026-12-15",
+      "p": "Plasma One",
+      "t": "Country list changed — 1 appeared",
+      "s": "Automated check",
+      "u": "https://www.plasma.org/personal",
+      "added": [
+        "United Arab Emirates"
+      ],
+      "removed": [],
+      "suspect": false
+    },
+    {
+      "d": "2026-12-15",
+      "p": "Rizon",
+      "t": "Country list changed — 4 appeared, 61 disappeared",
+      "s": "Automated check",
+      "u": "https://www.cryptocardhub.com/card/rizon-card",
+      "added": [
+        "Cayman Islands",
+        "Jersey",
+        "Pakistan",
+        "Turks and Caicos Islands"
+      ],
+      "removed": [
+        "Andorra",
+        "Armenia",
+        "Azerbaijan",
+        "Bahrain",
+        "Bhutan",
+        "Botswana",
+        "Brunei",
+        "Burundi",
+        "Cambodia",
+        "Chad",
+        "Chile",
+        "Comoros",
+        "Djibouti",
+        "Equatorial Guinea",
+        "Eswatini",
+        "Ethiopia",
+        "Fiji",
+        "Gabon",
+        "Georgia",
+        "Iceland",
+        "Indonesia",
+        "Jamaica",
+        "Jordan",
+        "Kazakhstan",
+        "Kiribati",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Lesotho",
+        "Liechtenstein",
+        "Madagascar",
+        "Malawi",
+        "Maldives",
+        "Marshall Islands",
+        "Mauritius",
+        "Micronesia",
+        "Mongolia",
+        "Nauru",
+        "Norway",
+        "Oman",
+        "Palau",
+        "Palestine",
+        "Papua New Guinea",
+        "Qatar",
+        "Rwanda",
+        "Samoa",
+        "San Marino",
+        "Sao Tome and Principe",
+        "Saudi Arabia",
+        "Seychelles",
+        "Solomon Islands",
+        "South Korea",
+        "Sri Lanka",
+        "Switzerland",
+        "Tajikistan",
+        "Timor-Leste",
+        "Tonga",
+        "Tunisia",
+        "Turkmenistan",
+        "Tuvalu",
+        "Uzbekistan",
+        "Vatican City"
+      ],
+      "suspect": false
+    },
     {
       "d": "2026-12-07",
       "p": "Tria",
