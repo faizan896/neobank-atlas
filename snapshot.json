@@ -1,10 +1,10 @@
 {
-  "runs": 23,
-  "at": "2026-12-15",
+  "runs": 24,
+  "at": "2026-12-21",
   "seen": {
     "Ready": {
       "url": "https://www.cryptocardhub.com/card/ready-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 8,
       "list": [
         "Andorra",
@@ -19,7 +19,7 @@
     },
     "1inch Card": {
       "url": "https://www.cryptocardhub.com/card/1inch-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 37,
       "list": [
         "Australia",
@@ -63,7 +63,7 @@
     },
     "Avalanche Card": {
       "url": "https://www.cryptocardhub.com/card/avalanche-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 188,
       "list": [
         "Afghanistan",
@@ -258,7 +258,7 @@
     },
     "Avici": {
       "url": "https://www.cryptocardhub.com/card/avici-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 71,
       "list": [
         "Antigua and Barbuda",
@@ -336,7 +336,7 @@
     },
     "Binance Card": {
       "url": "https://www.cryptocardhub.com/card/binance-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 44,
       "list": [
         "Argentina",
@@ -387,7 +387,7 @@
     },
     "Bitget Wallet": {
       "url": "https://web3.bitget.com/card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 25,
       "list": [
         "Argentina",
@@ -419,7 +419,7 @@
     },
     "Bitpanda": {
       "url": "https://www.cryptocardhub.com/card/bitpanda-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 32,
       "list": [
         "Australia",
@@ -458,7 +458,7 @@
     },
     "BitPay Card": {
       "url": "https://www.cryptocardhub.com/card/bitpay-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 1,
       "list": [
         "United States"
@@ -466,7 +466,7 @@
     },
     "Bleap": {
       "url": "https://www.bleap.finance/en-us/legal-agreements/bleap-cardholder-terms-eea",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 48,
       "list": [
         "Afghanistan",
@@ -521,7 +521,7 @@
     },
     "Bybit Card": {
       "url": "https://www.bybit.com/en/help-center/article/FAQ-Bybit-Card-General-Inquiries",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 7,
       "list": [
         "Argentina",
@@ -535,7 +535,7 @@
     },
     "CEX.IO Card": {
       "url": "https://www.cryptocardhub.com/card/cex-io-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 35,
       "list": [
         "Austria",
@@ -577,7 +577,7 @@
     },
     "COCA": {
       "url": "https://www.spendnode.io/crypto-cards/coca/",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 82,
       "list": [
         "Andorra",
@@ -675,7 +675,7 @@
     },
     "Crypto.com": {
       "url": "https://help.crypto.com/en/articles/5792178-crypto-com-app-geo-restrictions",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 70,
       "list": [
         "Afghanistan",
@@ -752,7 +752,7 @@
     },
     "Cypher": {
       "url": "https://www.cryptocardhub.com/card/cypher-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 6,
       "list": [
         "Australia",
@@ -765,7 +765,7 @@
     },
     "Decaf": {
       "url": "https://www.cryptocardhub.com/card/decaf-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 187,
       "list": [
         "Afghanistan",
@@ -959,35 +959,101 @@
     },
     "EtherFi Cash": {
       "url": "https://help.ether.fi/en/articles/262373-where-is-ether-fi-currently-unavailable",
-      "at": "2026-09-07",
-      "count": 20,
+      "at": "2026-12-21",
+      "count": 87,
       "list": [
-        "Belarus",
-        "China",
-        "Estonia",
-        "Finland",
+        "Andorra",
+        "Argentina",
+        "Australia",
+        "Austria",
+        "Bahamas",
+        "Bahrain",
+        "Bangladesh",
+        "Barbados",
+        "Belgium",
+        "Belize",
+        "Bermuda",
+        "Bolivia",
+        "Brazil",
+        "British Virgin Islands",
+        "Bulgaria",
+        "Canada",
+        "Cayman Islands",
+        "Chile",
+        "Colombia",
+        "Costa Rica",
+        "Croatia",
+        "Cyprus",
+        "Czech Republic",
+        "Denmark",
+        "Dominica",
+        "Dominican Republic",
+        "Ecuador",
+        "El Salvador",
+        "France",
         "Georgia",
+        "Germany",
+        "Gibraltar",
+        "Greece",
+        "Grenada",
+        "Guatemala",
+        "Guernsey",
+        "Guyana",
+        "Honduras",
+        "Hong Kong",
         "Hungary",
-        "India",
-        "Iraq",
-        "Israel",
+        "Iceland",
+        "Ireland",
+        "Isle of Man",
+        "Italy",
+        "Japan",
+        "Jersey",
+        "Latvia",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Malaysia",
+        "Maldives",
+        "Malta",
+        "Mauritius",
         "Mexico",
-        "Morocco",
-        "Nepal",
-        "Netherlands",
-        "Pakistan",
-        "Russia",
-        "Turkey",
-        "Ukraine",
+        "Monaco",
+        "New Zealand",
+        "Nigeria",
+        "Norway",
+        "Oman",
+        "Palau",
+        "Panama",
+        "Paraguay",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Puerto Rico",
+        "Romania",
+        "Saudi Arabia",
+        "Seychelles",
+        "Singapore",
+        "Slovakia",
+        "Slovenia",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Suriname",
+        "Sweden",
+        "Switzerland",
+        "Taiwan",
+        "Thailand",
+        "United Arab Emirates",
+        "United Kingdom",
         "United States",
-        "Venezuela",
-        "Vietnam"
-      ],
-      "staleSince": "2026-09-14"
+        "Uruguay",
+        "Vanuatu"
+      ]
     },
     "Exa": {
       "url": "https://www.cryptocardhub.com/card/exa-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 66,
       "list": [
         "Antigua and Barbuda",
@@ -1060,7 +1126,7 @@
     },
     "Fold": {
       "url": "https://www.cryptocardhub.com/card/fold-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 191,
       "list": [
         "Afghanistan",
@@ -1258,7 +1324,7 @@
     },
     "Gemini Credit Card": {
       "url": "https://www.cryptocardhub.com/card/gemini-credit-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 197,
       "list": [
         "Afghanistan",
@@ -1462,7 +1528,7 @@
     },
     "Holyheld": {
       "url": "https://www.cryptocardhub.com/card/holyheld-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 42,
       "list": [
         "Afghanistan",
@@ -1511,7 +1577,7 @@
     },
     "Hyperbeat": {
       "url": "https://www.cryptocardhub.com/card/hyperbeat-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 195,
       "list": [
         "Afghanistan",
@@ -1713,7 +1779,7 @@
     },
     "Kolo": {
       "url": "https://www.cryptocardhub.com/card/kolo-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 191,
       "list": [
         "Afghanistan",
@@ -1911,7 +1977,7 @@
     },
     "Krak": {
       "url": "https://www.cryptocardhub.com/card/krak-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 191,
       "list": [
         "Afghanistan",
@@ -2109,7 +2175,7 @@
     },
     "MetaMask": {
       "url": "https://www.cryptocardhub.com/card/metamask-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 52,
       "list": [
         "Andorra",
@@ -2205,11 +2271,12 @@
         "Switzerland",
         "United Kingdom",
         "United States"
-      ]
+      ],
+      "staleSince": "2026-12-21"
     },
     "Oobit": {
       "url": "https://www.cryptocardhub.com/card/oobit-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 104,
       "list": [
         "Afghanistan",
@@ -2320,7 +2387,7 @@
     },
     "Payy": {
       "url": "https://www.cryptocardhub.com/card/payy-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 2,
       "list": [
         "Argentina",
@@ -2329,7 +2396,7 @@
     },
     "Phantom": {
       "url": "https://www.cryptocardhub.com/card/phantom-cash-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 6,
       "list": [
         "Australia",
@@ -2342,7 +2409,7 @@
     },
     "Plasma One": {
       "url": "https://www.plasma.org/personal",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 2,
       "list": [
         "United Arab Emirates",
@@ -2351,7 +2418,7 @@
     },
     "RedotPay": {
       "url": "https://helpcenter.redotpay.com/en/articles/10339263-unsupported-countries-regions",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 31,
       "list": [
         "Afghanistan",
@@ -2389,7 +2456,7 @@
     },
     "Revolut": {
       "url": "https://www.cryptocardhub.com/card/revolut-crypto-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 50,
       "list": [
         "Australia",
@@ -2446,7 +2513,7 @@
     },
     "Rizon": {
       "url": "https://www.cryptocardhub.com/card/rizon-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 136,
       "list": [
         "Afghanistan",
@@ -2809,7 +2876,7 @@
     },
     "Tangem": {
       "url": "https://www.cryptocardhub.com/card/tangem-pay-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 62,
       "list": [
         "Andorra",
@@ -2878,7 +2945,7 @@
     },
     "Tria": {
       "url": "https://www.cryptocardhub.com/card/tria-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 190,
       "list": [
         "Afghanistan",
@@ -3075,7 +3142,7 @@
     },
     "Trustee Plus": {
       "url": "https://www.cryptocardhub.com/card/trustee-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 36,
       "list": [
         "Australia",
@@ -3118,7 +3185,7 @@
     },
     "Tuyo": {
       "url": "https://www.cryptocardhub.com/card/tuyo-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 56,
       "list": [
         "Afghanistan",
@@ -3181,7 +3248,7 @@
     },
     "UglyCash": {
       "url": "https://www.cryptocardhub.com/card/uglycash-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 26,
       "list": [
         "Argentina",
@@ -3214,7 +3281,7 @@
     },
     "UR": {
       "url": "https://www.cryptocardhub.com/card/ur-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 227,
       "list": [
         "Afghanistan",
@@ -3455,7 +3522,7 @@
     },
     "Xapo Bank": {
       "url": "https://www.cryptocardhub.com/card/xapo-bank-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 76,
       "list": [
         "Afghanistan",
@@ -3538,7 +3605,7 @@
     },
     "XPlace": {
       "url": "https://www.cryptocardhub.com/card/xplace-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 194,
       "list": [
         "Afghanistan",
@@ -3739,7 +3806,7 @@
     },
     "xPortal": {
       "url": "https://www.cryptocardhub.com/card/xportal-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 35,
       "list": [
         "Australia",
@@ -3781,7 +3848,7 @@
     },
     "ZEN.com": {
       "url": "https://www.cryptocardhub.com/card/zen-card",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 85,
       "list": [
         "Afghanistan",
@@ -3873,7 +3940,7 @@
     },
     "Plutus": {
       "url": "https://www.plutus.it/help/currently-supported-countries",
-      "at": "2026-12-15",
+      "at": "2026-12-21",
       "count": 29,
       "list": [
         "Austria",
